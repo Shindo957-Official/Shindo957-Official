@@ -17,18 +17,16 @@ Welcome to my GitHub! I build fun projects spanning web apps, game tools, script
 ✨ Here are some things I’ve worked on:
 
 ### 🚀 **Not-waybar-airpods-module**  
-Python module for displaying AirPods status in system panels. :contentReference[oaicite:13]{index=13}
+Python module for displaying AirPods status in system panels. 
 
 ### 🎮 **Domer**  
-A TypeScript project with game- or utility-focused logic. :contentReference[oaicite:14]{index=14}
+A TypeScript project . 
 
 ### 🌌 **ShindoHub**  
-JavaScript project inspired by community tools. :contentReference[oaicite:15]{index=15}
+JavaScript project inspired by community tools. 
 
 ### 🚀 **GalaxySHindo**  
-TypeScript project in the Shindo ecosystem. :contentReference[oaicite:16]{index=16}
-
-*(Add more projects as you build them!)*
+TypeScript project 
 
 ---
 
